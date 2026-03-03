@@ -1,0 +1,312 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "SUCI(C) Connect - Political Party Mobile App Frontend",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement Splash Screen with party logo, app name, and tagline",
+      "acceptanceCriteria": [
+        "Party logo is centered on screen",
+        "App name 'SUCI(C) Connect' is displayed prominently",
+        "Tagline 'Struggle for Equality, Justice and Socialist Transformation' appears below logo"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/SplashScreen.tsx",
+          "operation": "create",
+          "description": "Create splash screen component displaying the SUCI(C) party logo from frontend/public/assets/generated/suci-logo.dim_200x200.png, app name 'SUCI(C) Connect', and tagline 'Struggle for Equality, Justice and Socialist Transformation'. Use red and white color scheme, center all content vertically and horizontally, auto-navigate to login after 3 seconds."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for SplashScreen component at path '/' and configure it as the initial landing page. Ensure splash screen redirects to '/login' after timeout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create Login Screen with OTP authentication flow",
+      "acceptanceCriteria": [
+        "Mobile number input field accepts phone numbers",
+        "OTP verification process is functional",
+        "Login button triggers authentication",
+        "Registration link navigates to registration flow"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/LoginScreen.tsx",
+          "operation": "create",
+          "description": "Create login screen with mobile number input field, OTP verification flow, and login button. Use the authorization component's Internet Identity authentication (useInternetIdentity hook). Include a 'New User?' registration prompt. Apply red/white styling with large touch-friendly buttons optimized for 360x800 viewport."
+        },
+        {
+          "path": "frontend/src/components/ProfileSetupModal.tsx",
+          "operation": "create",
+          "description": "Create modal component for first-time user profile setup. Ask for user name and phone number when getCallerUserProfile returns null. Use saveCallerUserProfile to persist data. Follow authorization component's profile setup prevention guidelines to avoid modal flash on load."
+        },
+        {
+          "path": "frontend/src/hooks/useGetCallerUserProfile.ts",
+          "operation": "create",
+          "description": "Create custom hook for fetching current user profile using getCallerUserProfile backend method. Implement proper loading state management to prevent profile setup modal flash as specified in authorization component usage. Return isLoading, isFetched, and profile data."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for LoginScreen at '/login'. Wire ProfileSetupModal to show when user is authenticated but has no profile. Ensure modal only appears after actor is ready and profile fetch is complete."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Build Home Dashboard with navigation menu and bottom tabs",
+      "acceptanceCriteria": [
+        "Top bar displays notification and profile icons",
+        "Banner area shows party slogan or leader message",
+        "Grid menu displays all 8 navigation options in card format",
+        "Bottom navigation bar has 4 tabs: Home, Events, Donate, Profile",
+        "All navigation items are clickable and route to respective screens"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomeDashboard.tsx",
+          "operation": "create",
+          "description": "Create home dashboard with top bar (notification icon, profile icon), banner section using frontend/public/assets/generated/banner-home.dim_360x120.png, and 8-item grid menu (About Party, Ideology, Campaigns, Mass Movements, Publications, Events, Join Wings, Donate). Use card-based layout with soft shadows and rounded corners. Apply red and white color palette. Implement navigation to respective screens on card click."
+        },
+        {
+          "path": "frontend/src/components/BottomNavigation.tsx",
+          "operation": "create",
+          "description": "Create bottom navigation bar component with 4 tabs: Home, Events, Donate, Profile. Use large touch-friendly tap targets. Apply red accent color for active tab, white background. Wire navigation to respective routes using TanStack Router."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create layout wrapper component that includes BottomNavigation for all main app screens. Ensure layout is optimized for 360x800 mobile viewport with proper spacing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for HomeDashboard at '/home'. Wire Layout component to wrap protected routes that require bottom navigation. Configure navigation guard to redirect unauthenticated users to /login."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create About Party Screen with party details and history",
+      "acceptanceCriteria": [
+        "Party logo appears at top of screen",
+        "All party details are displayed correctly with proper formatting",
+        "Party description is clearly visible",
+        "Party History section uses timeline-style layout"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AboutPartyScreen.tsx",
+          "operation": "create",
+          "description": "Create about party screen displaying party logo from frontend/public/assets/generated/suci-logo.dim_200x200.png at top, party details (Founded: 24 April 1948, Founder: Comrade Shibdas Ghosh, Headquarters: Kolkata, India, Current General Secretary: Provash Ghosh), party description 'A revolutionary political party working to uphold the cause of the working people and establish a socialist society based on Marxist-Leninist principles.', and Party History section in timeline-style layout. Use card-based sections with soft shadows."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for AboutPartyScreen at '/about-party'. Ensure route is accessible from HomeDashboard grid menu."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Implement Ideology Screen with five party principles",
+      "acceptanceCriteria": [
+        "Five ideology cards are displayed with appropriate icons",
+        "Each card shows ideology name and short description",
+        "Cards use consistent styling with shadows and rounded corners"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/IdeologyScreen.tsx",
+          "operation": "create",
+          "description": "Create ideology screen with 5 icon cards for: Marxism–Leninism (using frontend/public/assets/generated/icon-marxism.dim_80x80.png), Socialist Revolution (using frontend/public/assets/generated/icon-revolution.dim_80x80.png), Anti-Capitalism (using frontend/public/assets/generated/icon-anticapitalism.dim_80x80.png), Proletarian Culture (using frontend/public/assets/generated/icon-culture.dim_80x80.png), and Working-Class Empowerment (using frontend/public/assets/generated/icon-empowerment.dim_80x80.png). Each card includes ideology name and short description. Apply card-based layout with soft shadows and rounded corners."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for IdeologyScreen at '/ideology'. Wire navigation from HomeDashboard grid menu."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create Join Organizational Wings Screen with membership registration",
+      "acceptanceCriteria": [
+        "Five organizational wing cards are displayed",
+        "Each card has a functional Join button",
+        "Join button initiates membership registration process"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/JoinWingsScreen.tsx",
+          "operation": "create",
+          "description": "Create join wings screen with 5 cards for: Democratic Students Organisation, Democratic Youth Organisation, Women's Organization, United Trade Union Centre, and Peasant Organization. Each card has a Join button that updates user profile (hasJoinedWings field) via saveCallerUserProfile. Show confirmation message on successful join. Use card-based layout with large touch-friendly buttons."
+        },
+        {
+          "path": "frontend/src/hooks/useSaveCallerUserProfile.ts",
+          "operation": "create",
+          "description": "Create mutation hook for saving user profile using saveCallerUserProfile backend method. Include error handling and success feedback. Invalidate user profile query cache on success."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for JoinWingsScreen at '/join-wings'. Ensure authentication is required to access this screen."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Build Campaigns/Mass Movements Screen with participation features",
+      "acceptanceCriteria": [
+        "Campaign cards display title and description",
+        "Each card has Participate button that allows user engagement",
+        "Share icon enables sharing campaign details",
+        "Cards support multiple campaigns displayed as scrollable list"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/CampaignsScreen.tsx",
+          "operation": "create",
+          "description": "Create campaigns screen displaying campaign cards fetched from getAllCampaigns backend method. Each card shows title, description, Participate button, and Share icon. Participate button allows user engagement. Share icon enables sharing campaign details via Web Share API. Display campaigns as scrollable list with card-based layout."
+        },
+        {
+          "path": "frontend/src/hooks/useGetAllCampaigns.ts",
+          "operation": "create",
+          "description": "Create query hook for fetching all campaigns using getAllCampaigns backend method. Return campaigns array with loading and error states."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for CampaignsScreen at '/campaigns'. Wire navigation from HomeDashboard grid menu."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Create Publications Screen with party literature",
+      "acceptanceCriteria": [
+        "Publication cards display title and publication date",
+        "Each card has a Read button",
+        "All specified publications are included: Proletarian Era, Ganadabi, Unity, and others",
+        "Read button opens publication content"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/PublicationsScreen.tsx",
+          "operation": "create",
+          "description": "Create publications screen displaying publication cards fetched from getAllPublications backend method. Each card shows title, date, language, and Read button using frontend/public/assets/generated/publication-cover.dim_120x180.png as placeholder cover. Publications include: Proletarian Era (English), Ganadabi (Bengali), Unity (Malayalam), and other regional publications. Use card layout with proper image sizing."
+        },
+        {
+          "path": "frontend/src/hooks/useGetAllPublications.ts",
+          "operation": "create",
+          "description": "Create query hook for fetching all publications using getAllPublications backend method. Return publications array with loading and error states."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for PublicationsScreen at '/publications'. Wire navigation from HomeDashboard grid menu."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Implement Events Screen with event participation",
+      "acceptanceCriteria": [
+        "Event cards show date and location information",
+        "Each event card has Join Event button",
+        "Join Event button registers user participation",
+        "Events are displayed in chronological order"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/EventsScreen.tsx",
+          "operation": "create",
+          "description": "Create events screen displaying event cards fetched from getAllEvents backend method. Each card shows date, location, and Join Event button. Sort events chronologically. Join Event button registers user participation. Use card-based layout with soft shadows. This screen is accessible from both HomeDashboard grid menu and BottomNavigation."
+        },
+        {
+          "path": "frontend/src/hooks/useGetAllEvents.ts",
+          "operation": "create",
+          "description": "Create query hook for fetching all events using getAllEvents backend method. Return events array sorted by date with loading and error states."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for EventsScreen at '/events'. Ensure it is accessible from both HomeDashboard grid menu and BottomNavigation Events tab."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Create Donate Screen with Stripe payment integration",
+      "acceptanceCriteria": [
+        "Donation amount input field accepts numerical values",
+        "UPI payment option is available and functional",
+        "Card payment option is available and functional",
+        "Message 'Support the movement for social justice' is prominently displayed",
+        "Payment processing handles donations securely"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/DonateScreen.tsx",
+          "operation": "create",
+          "description": "Create donate screen with donation amount input field, message 'Support the movement for social justice', and payment buttons. Use the stripe component to handle payment via UPI and Card options. Use useCreateCheckoutSession hook to initiate payment. Redirect to Stripe checkout using window.location.href with session.url. Include PaymentSetup component to configure Stripe if not yet configured. This screen is accessible from both HomeDashboard grid menu and BottomNavigation Donate tab. Verify the stripe component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/PaymentSetup.tsx",
+          "operation": "create",
+          "description": "Create payment setup component using the stripe component. Check isStripeConfigured backend method. If not configured and user is admin, show setup panel for Stripe secret key and allowed countries using setStripeConfiguration. Do not show setup panel if already configured. Verify the stripe component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/hooks/useCreateCheckoutSession.ts",
+          "operation": "create",
+          "description": "Create mutation hook for Stripe checkout session using createCheckoutSession backend method as specified in the stripe component. Pass ShoppingItem array, parse JSON result to get CheckoutSession with url. Validate that url exists before returning. Include proper error handling. Verify the stripe component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/PaymentSuccess.tsx",
+          "operation": "create",
+          "description": "Create payment success component displaying confirmation message with party branding. Show thank you message for supporting the movement. Include navigation back to home. Use red and white color scheme."
+        },
+        {
+          "path": "frontend/src/pages/PaymentFailure.tsx",
+          "operation": "create",
+          "description": "Create payment failure component displaying error message with option to retry donation. Include navigation back to donate screen and home. Use red and white color scheme with appropriate error styling."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add routes for DonateScreen at '/donate', PaymentSuccess at '/payment-success', and PaymentFailure at '/payment-failure'. Ensure DonateScreen is accessible from both HomeDashboard grid menu and BottomNavigation Donate tab. Register payment status routes as required by stripe component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Apply red and white theme with mobile-first design system",
+      "acceptanceCriteria": [
+        "Primary color is red with white backgrounds throughout app",
+        "All cards have soft shadows and rounded corners",
+        "Buttons are large and easy to tap on mobile devices",
+        "Typography uses Poppins or Inter font family",
+        "Visual hierarchy clearly guides user attention",
+        "Party logo appears on all main navigation screens",
+        "Layout is optimized for 360x800 mobile viewport",
+        "Design maintains serious, professional, ideological aesthetic"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles to use red (#DC2626 or similar) as primary color and white backgrounds. Import Poppins or Inter font family from Google Fonts. Define CSS custom properties for primary red, white background, card shadows, and rounded corners. Set base font size and line height for mobile-first 360x800 viewport. Apply professional, ideological design aesthetic."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind theme with red as primary color (red-600 or custom shade), white backgrounds, Poppins or Inter as font family. Set default border radius for cards (rounded-lg), shadow utilities for soft shadows, and spacing scale optimized for mobile viewport. Configure container max-width for 360px mobile-first design."
+        }
+      ]
+    }
+  ]
+}

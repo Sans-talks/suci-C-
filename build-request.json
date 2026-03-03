@@ -1,0 +1,266 @@
+{
+  "kind": "build_request",
+  "title": "Create SUCI(C) political party engagement mobile app with 10 screens",
+  "projectName": "SUCI(C) Connect",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Implement a Splash Screen displaying the party logo centered, app name 'SUCI(C) Connect', and tagline 'Struggle for Equality, Justice and Socialist Transformation' below the logo",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Splash Screen - Party logo centered - App name: SUCI(C) Connect - Tagline below logo"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Party logo is centered on screen",
+        "App name 'SUCI(C) Connect' is displayed prominently",
+        "Tagline 'Struggle for Equality, Justice and Socialist Transformation' appears below logo"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a Login Screen with mobile number input field, OTP verification flow, login button, and new user registration link",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Login Screen - Mobile number input - OTP verification - Login button - New user registration link"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Mobile number input field accepts phone numbers",
+        "OTP verification process is functional",
+        "Login button triggers authentication",
+        "Registration link navigates to registration flow"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Build Home Dashboard with top bar containing notification icon and profile icon, banner section for party slogan or leader message, grid menu with 8 options (About Party, Ideology, Campaigns, Mass Movements, Publications, Events, Join Wings, Donate), and bottom navigation with Home, Events, Donate, and Profile tabs",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Home Dashboard - Top bar: Notification icon, Profile icon - Banner: Party slogan or leader message - Grid Menu: About Party, Ideology, Campaigns, Mass Movements, Publications, Events, Join Wings, Donate - Bottom Navigation: Home | Events | Donate | Profile"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Top bar displays notification and profile icons",
+        "Banner area shows party slogan or leader message",
+        "Grid menu displays all 8 navigation options in card format",
+        "Bottom navigation bar has 4 tabs: Home, Events, Donate, Profile",
+        "All navigation items are clickable and route to respective screens"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create About Party Screen displaying party logo at top, party details (Founded: 24 April 1948, Founder: Comrade Shibdas Ghosh, Headquarters: Kolkata, India, Current General Secretary: Provash Ghosh), party description 'A revolutionary political party working to uphold the cause of the working people and establish a socialist society based on Marxist-Leninist principles.', and Party History section in timeline style layout",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "About Party Screen - Party logo at top - Founded: 24 April 1948 - Founder: Shibdas Ghosh - Headquarters: Kolkata - Description of party mission - Party History - Short timeline style layout"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Party logo appears at top of screen",
+        "All party details are displayed correctly with proper formatting",
+        "Party description is clearly visible",
+        "Party History section uses timeline-style layout"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement Ideology Screen with icon cards for five party principles: Marxism–Leninism, Socialist Revolution, Anti-Capitalism, Proletarian Culture, and Working-Class Empowerment, each card including a short description",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Ideology Screen - Display ideology as icon cards: Marxism–Leninism, Socialist Revolution, Anti-Capitalism, Proletarian Culture, Working-Class Empowerment - Each card includes a short description"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Five ideology cards are displayed with appropriate icons",
+        "Each card shows ideology name and short description",
+        "Cards use consistent styling with shadows and rounded corners"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create Join Organizational Wings Screen with cards for five party wings: Democratic Students Organisation, Democratic Youth Organisation, Women's Organization, United Trade Union Centre, and Peasant Organization, each card having a Join button",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Join Organizational Wings Screen - Cards with Join button: Democratic Students Organisation, Democratic Youth Organisation, Women's Organization, United Trade Union Centre, Peasant Organization"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Five organizational wing cards are displayed",
+        "Each card has a functional Join button",
+        "Join button initiates membership registration process"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Build Campaigns/Mass Movements Screen displaying ongoing protests and struggles as cards with campaign title, short description, Participate button, and Share icon for each campaign",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Campaigns / Mass Movements Screen - Ongoing protests and struggles - Campaign title - Short description - Participate button - Share icon"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Campaign cards display title and description",
+        "Each card has Participate button that allows user engagement",
+        "Share icon enables sharing campaign details",
+        "Cards support multiple campaigns displayed as scrollable list"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Create Publications Screen showing party publications (Proletarian Era in English, Ganadabi in Bengali, Unity in Malayalam, and other regional publications) in card layout with Title, Date, and Read button for each publication",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Publications Screen - Show party publications: Proletarian Era (English), Ganadabi (Bengali), Unity (Malayalam), Other regional publications - Card layout with: Title | Date | Read button"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Publication cards display title and publication date",
+        "Each card has a Read button",
+        "All specified publications are included: Proletarian Era, Ganadabi, Unity, and others",
+        "Read button opens publication content"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Implement Events Screen displaying rallies, protests, and meetings as cards with Date, Location, and Join Event button for each event",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Events Screen - Rallies, protests, meetings - Event card with: Date, Location, Join Event button"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Event cards show date and location information",
+        "Each event card has Join Event button",
+        "Join Event button registers user participation",
+        "Events are displayed in chronological order"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Create Donate Screen with donation amount input field, payment options (UPI and Card), and message 'Support the movement for social justice'",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Donate Screen - Enter donation amount - Pay via UPI - Pay via Card - Message: 'Support the movement for social justice'"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Donation amount input field accepts numerical values",
+        "UPI payment option is available and functional",
+        "Card payment option is available and functional",
+        "Message 'Support the movement for social justice' is prominently displayed",
+        "Payment processing handles donations securely"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Apply red and white color palette throughout the app representing party identity, use card-based layout with soft shadows and rounded corners, implement large touch-friendly buttons, use Poppins or Inter typography, maintain strong visual hierarchy, display party logo on main screens, and ensure mobile-first design optimized for 360x800 viewport",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Design Style: Serious, ideological, and professional political app. Use a red and white color palette representing the party's identity. Minimal layout with card-based sections, soft shadows, and rounded corners.",
+          "Red primary color with white background - Card-based layout with soft shadows - Large touch-friendly buttons - Simple typography (Poppins or Inter) - Strong visual hierarchy - Party logo visible on main screens - Focus on participation and mass engagement",
+          "Mobile Frame: 360x800 (mobile-first design)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary color is red with white backgrounds throughout app",
+        "All cards have soft shadows and rounded corners",
+        "Buttons are large and easy to tap on mobile devices",
+        "Typography uses Poppins or Inter font family",
+        "Visual hierarchy clearly guides user attention",
+        "Party logo appears on all main navigation screens",
+        "Layout is optimized for 360x800 mobile viewport",
+        "Design maintains serious, professional, ideological aesthetic"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Implement backend data models and API endpoints to support user authentication (mobile OTP), user profiles, campaigns data, publications data, events data, organizational wings membership, and donation transactions",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores and manages user authentication data",
+        "Campaign, publication, and event data can be created and retrieved",
+        "Organizational wing membership requests are stored",
+        "Donation transactions are recorded securely",
+        "All data persists across canister upgrades"
+      ]
+    }
+  ],
+  "constraints": [
+    "Design must be mobile-first with 360x800 viewport optimization",
+    "Color palette must strictly use red and white only",
+    "All party information must match the real details provided: Founded 24 April 1948, Founder Comrade Shibdas Ghosh, Current General Secretary Provash Ghosh, Headquarters Kolkata",
+    "Typography must use either Poppins or Inter font family only"
+  ],
+  "nonGoals": [
+    "Desktop or tablet-specific layouts",
+    "Social media integration beyond basic sharing",
+    "Real-time chat or messaging features",
+    "Third-party authentication providers (only OTP-based authentication)",
+    "Advanced analytics or user tracking",
+    "Multi-language support beyond displaying publication languages"
+  ],
+  "imageRequirements": {
+    "required": [
+      "SUCI(C) party logo, red hammer and sickle emblem with professional political style (suci-logo.dim_200x200.png)",
+      "Marxism-Leninism ideology icon, red and white minimalist design (icon-marxism.dim_80x80.png)",
+      "Socialist Revolution ideology icon, red and white minimalist design (icon-revolution.dim_80x80.png)",
+      "Anti-Capitalism ideology icon, red and white minimalist design (icon-anticapitalism.dim_80x80.png)",
+      "Proletarian Culture ideology icon, red and white minimalist design (icon-culture.dim_80x80.png)",
+      "Working-Class Empowerment ideology icon, red and white minimalist design (icon-empowerment.dim_80x80.png)",
+      "Home dashboard banner with party slogan background, red gradient with subtle texture (banner-home.dim_360x120.png)",
+      "Generic publication cover placeholder, red and white design (publication-cover.dim_120x180.png)"
+    ],
+    "edits": []
+  }
+}

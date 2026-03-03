@@ -1,0 +1,23 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router configuration, route definitions for all screens, authentication state management, and profile setup modal integration.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including user profile management, campaigns, publications, events, Stripe checkout, and admin checks.",
+  "frontend/src/pages/SplashScreen.tsx": "Splash screen displaying SUCI(C) logo, app name, and tagline with auto-redirect to login after 3 seconds.",
+  "frontend/src/pages/LoginScreen.tsx": "Login screen with Internet Identity authentication, party branding, and registration prompt.",
+  "frontend/src/pages/HomeDashboard.tsx": "Home dashboard with top bar, banner, 8-item grid menu for navigation, and party branding.",
+  "frontend/src/pages/AboutPartyScreen.tsx": "About party screen displaying party logo, founding details, mission statement, and timeline-style history section.",
+  "frontend/src/pages/IdeologyScreen.tsx": "Ideology screen with five icon cards displaying party principles with descriptions.",
+  "frontend/src/pages/JoinWingsScreen.tsx": "Join organizational wings screen with cards for five party wings and join functionality.",
+  "frontend/src/pages/CampaignsScreen.tsx": "Campaigns screen displaying active campaigns with participate and share functionality.",
+  "frontend/src/pages/PublicationsScreen.tsx": "Publications screen showing party literature with cover images and read buttons.",
+  "frontend/src/pages/EventsScreen.tsx": "Events screen displaying rallies and meetings with date, location, and join functionality.",
+  "frontend/src/pages/DonateScreen.tsx": "Donate screen with amount input and Stripe payment integration for UPI and card payments.",
+  "frontend/src/pages/PaymentSuccess.tsx": "Payment success confirmation screen with thank you message and navigation.",
+  "frontend/src/pages/PaymentFailure.tsx": "Payment failure screen with error message and retry options.",
+  "frontend/src/pages/ProfileScreen.tsx": "Profile screen displaying user information and logout functionality.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component that includes bottom navigation for main app screens.",
+  "frontend/src/components/BottomNavigation.tsx": "Bottom navigation bar with four tabs (Home, Events, Donate, Profile) and active state highlighting.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal for first-time user profile setup requesting name and phone number.",
+  "frontend/src/components/PaymentSetup.tsx": "Admin-only component for configuring Stripe payment settings with secret key and allowed countries.",
+  "frontend/src/index.css": "Global styles with red and white OKLCH color system, Inter font family, and mobile-first optimizations for 360x800 viewport.",
+  "frontend/tailwind.config.js": "Tailwind configuration with red primary color, Inter font, mobile-first container settings, and enhanced shadows for card-based design."
+}

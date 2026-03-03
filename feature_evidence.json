@@ -1,0 +1,253 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-implement-a-splash-screen-displaying-the-party-logo-centered-app-name-suci-c-connect-and-tagline-struggle-for-equality-justice-and-socialist-transformation-below-the-logo",
+      "featureTitle": "Implement a Splash Screen displaying the party logo centered, app name 'SUCI(C) Connect', and tagline 'Struggle for Equality, Justice and Socialist Transformation' below the logo",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/SplashScreen.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-login-screen-with-mobile-number-input-field-otp-verification-flow-login-button-and-new-user-registration-link",
+      "featureTitle": "Create a Login Screen with mobile number input field, OTP verification flow, login button, and new user registration link",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ProfileSetupModal.tsx",
+        "frontend/src/pages/LoginScreen.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-home-dashboard-with-top-bar-containing-notification-icon-and-profile-icon-banner-section-for-party-slogan-or-leader-message-grid-menu-with-8-options-about-party-ideology-campaigns-mass-movements-publications-events-join-wings-donate-and-bottom-navigation-with-home-events-donate-and-profile-tabs",
+      "featureTitle": "Build Home Dashboard with top bar containing notification icon and profile icon, banner section for party slogan or leader message, grid menu with 8 options (About Party, Ideology, Campaigns, Mass Movements, Publications, Events, Join Wings, Donate), and bottom navigation with Home, Events, Donate, and Profile tabs",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/BottomNavigation.tsx",
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/pages/HomeDashboard.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-about-party-screen-displaying-party-logo-at-top-party-details-founded-24-april-1948-founder-comrade-shibdas-ghosh-headquarters-kolkata-india-current-general-secretary-provash-ghosh-party-description-a-revolutionary-political-party-working-to-uphold-the-cause-of-the-working-people-and-establish-a-socialist-society-based-on-marxist-leninist-principles-and-party-history-section-in-timeline-style-layout",
+      "featureTitle": "Create About Party Screen displaying party logo at top, party details (Founded: 24 April 1948, Founder: Comrade Shibdas Ghosh, Headquarters: Kolkata, India, Current General Secretary: Provash Ghosh), party description 'A revolutionary political party working to uphold the cause of the working people and establish a socialist society based on Marxist-Leninist principles.', and Party History section in timeline style layout",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/AboutPartyScreen.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-ideology-screen-with-icon-cards-for-five-party-principles-marxism-leninism-socialist-revolution-anti-capitalism-proletarian-culture-and-working-class-empowerment-each-card-including-a-short-description",
+      "featureTitle": "Implement Ideology Screen with icon cards for five party principles: Marxism–Leninism, Socialist Revolution, Anti-Capitalism, Proletarian Culture, and Working-Class Empowerment, each card including a short description",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/IdeologyScreen.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-join-organizational-wings-screen-with-cards-for-five-party-wings-democratic-students-organisation-democratic-youth-organisation-women-s-organization-united-trade-union-centre-and-peasant-organization-each-card-having-a-join-button",
+      "featureTitle": "Create Join Organizational Wings Screen with cards for five party wings: Democratic Students Organisation, Democratic Youth Organisation, Women's Organization, United Trade Union Centre, and Peasant Organization, each card having a Join button",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/JoinWingsScreen.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-campaigns-mass-movements-screen-displaying-ongoing-protests-and-struggles-as-cards-with-campaign-title-short-description-participate-button-and-share-icon-for-each-campaign",
+      "featureTitle": "Build Campaigns/Mass Movements Screen displaying ongoing protests and struggles as cards with campaign title, short description, Participate button, and Share icon for each campaign",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/CampaignsScreen.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-publications-screen-showing-party-publications-proletarian-era-in-english-ganadabi-in-bengali-unity-in-malayalam-and-other-regional-publications-in-card-layout-with-title-date-and-read-button-for-each-publication",
+      "featureTitle": "Create Publications Screen showing party publications (Proletarian Era in English, Ganadabi in Bengali, Unity in Malayalam, and other regional publications) in card layout with Title, Date, and Read button for each publication",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/PublicationsScreen.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-events-screen-displaying-rallies-protests-and-meetings-as-cards-with-date-location-and-join-event-button-for-each-event",
+      "featureTitle": "Implement Events Screen displaying rallies, protests, and meetings as cards with Date, Location, and Join Event button for each event",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/EventsScreen.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-donate-screen-with-donation-amount-input-field-payment-options-upi-and-card-and-message-support-the-movement-for-social-justice",
+      "featureTitle": "Create Donate Screen with donation amount input field, payment options (UPI and Card), and message 'Support the movement for social justice'",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/PaymentSetup.tsx",
+        "frontend/src/pages/DonateScreen.tsx",
+        "frontend/src/pages/PaymentFailure.tsx",
+        "frontend/src/pages/PaymentSuccess.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-red-and-white-color-palette-throughout-the-app-representing-party-identity-use-card-based-layout-with-soft-shadows-and-rounded-corners-implement-large-touch-friendly-buttons-use-poppins-or-inter-typography-maintain-strong-visual-hierarchy-display-party-logo-on-main-screens-and-ensure-mobile-first-design-optimized-for-360x800-viewport",
+      "featureTitle": "Apply red and white color palette throughout the app representing party identity, use card-based layout with soft shadows and rounded corners, implement large touch-friendly buttons, use Poppins or Inter typography, maintain strong visual hierarchy, display party logo on main screens, and ensure mobile-first design optimized for 360x800 viewport",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
